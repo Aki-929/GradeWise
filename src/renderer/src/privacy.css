@@ -1,0 +1,36 @@
+:lang(zh-CN) {
+  font-family: Candara, "Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI", sans-serif;
+}
+.settings-modal { width: 450px; }
+.settings-heading { display: flex; align-items: center; justify-content: space-between; }
+.settings-heading h2 { margin: 0; }
+.settings-close { background: transparent; color: #702416; border: 0; font-size: 26px; padding: 0 8px; }
+.settings-group { padding: 16px; background: #E1EDE7; color: #36584F; border-radius: 4px; display: flex; flex-direction: column; gap: 10px; }
+.settings-group h3, .settings-group p { margin: 0; }
+.settings-group p { font-size: 14px; }
+.settings-group select { padding: 10px; border: 1px solid #C5D9D0; color: #36584F; background: #FFFFFF; border-radius: 4px; }
+.privacy-group { background: #F1DCD1; color: #702416; }
+.save-status { font-size: 13px; font-weight: 600; margin-top: 8px; }
+.save-error { color: #FFFFFF !important; background: #AD4029; padding: 6px; }
+.reset-button { padding: 12px; border: 1px solid #AD4029; color: #AD4029; background: transparent; font-weight: 600; border-radius: 4px; }
+.reset-button:hover { background: #AD4029; color: #FFFFFF; }
+.boot-screen { min-height: 100vh; padding: 32px; display: flex; flex-direction: column; gap: 16px; align-items: center; justify-content: center; color: #702416; }
+
+/* Author credit */
+.author-footer {
+  margin: 0 20px;
+  padding: 12px 0 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  font-family: Candara, "Microsoft YaHei UI", "Segoe UI", sans-serif;
+}
+.author-footer p {
+  margin: 0 0 4px;
+  color: #FFFFFF;
+  font-size: 12px;
+  line-height: 1.3;
+}
+.author-footer span {
+  color: #DCEAE4;
+  font-size: 11px;
+}
