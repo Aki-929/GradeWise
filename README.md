@@ -80,4 +80,7 @@ npm.cmd install
 npm.cmd run dev
 ```
 
-A packaged Windows installer has not yet been provided.
+## Download
+
+Download the latest Windows installer from the
+[Releases page](https://github.com/Aki-929/GradeWise/releases/latest).
